@@ -8,16 +8,6 @@ RFID integrated with cloud system which allows instructors to check attendance o
 Can KARACA
 Yigit YALCINKAYA
 
-# Repository Structure 
-### Please put the codes under the following folders. 
-* Node: Code for embedded processing and connectivity
-* Cloud: Code for cloud
-
-* Figures
-   * Screenshot(s) of UI 
-   * Hardware Images used in project
-   * Any necessary figure that makes your project clear
-
 ### Hardware setup
 ### RFID RC522 Pin Connection
 
