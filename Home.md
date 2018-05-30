@@ -12,20 +12,38 @@ Yigit YALCINKAYA
 ### Please put the codes under the following folders. 
 * Node: Code for embedded processing and connectivity
 * Cloud: Code for cloud
-* UI: Code for user interface(s)
+
 * Figures
    * Screenshot(s) of UI 
    * Hardware Images used in project
    * Any necessary figure that makes your project clear
-* Others: Please specify
-
-## Please write all necessary comments on your codes. If you have used an open source code, please give the link only with special thanks to the code owner.
 
 ### Hardware setup
-Components and boards that you use. Specify board-component connections by writing pin-to-pin connections. Experienced students may prefer drawing schematics.
+RFID RC522 Pin Connection
+
+*SDA to pin 10 on Arduino
+*SCK to pin 13 on Arduino
+*MOSI to pin 11 on Arduino
+*MISO to pin 12 on Arduino
+*IRQ to NC on Arduino
+*GND to GND on Arduino
+*RSD to pin 9 on Arduino
+*3.3V to 3.3V on Arduino
+
+ESP 8266 Pin Connection
+*RX to RX on Arduino
+*TX to TX on Arduino
+*GND to GND on Arduino
+*VCC to 5V on Arduino
+*CH_PD to 5V on Arduino
+
 
 ### Flow of data 
-Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
+*RFID reads the ID card
+*Data is sent to Node-Red with WIFI module
+*Node-Red converts the data to the student names
+*Node-Red sends student names to the mail adress
+
 
 ### Development Environment
 In this part, describe your development environment. Mainly,
