@@ -1,11 +1,12 @@
 
 # Description of the project
 
-Describe your project here ...
+RFID integrated with cloud system which allows instructors to check attendance of the students on an online platform
 
 # Team Members
 
-Introduce yourself shortly... 
+Can KARACA
+Yigit Yalcinkaya
 
 # Repository Structure 
 ### Please put the codes under the following folders. 
