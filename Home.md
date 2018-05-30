@@ -6,7 +6,7 @@ RFID integrated with cloud system which allows instructors to check attendance o
 # Team Members
 
 Can KARACA
-Yigit Yalcinkaya
+Yigit YALCINKAYA
 
 # Repository Structure 
 ### Please put the codes under the following folders. 
